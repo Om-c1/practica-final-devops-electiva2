@@ -87,7 +87,8 @@ app.get('/', (req, res) => {
           <span class="step">Render</span>
         </div>
         <footer class="footer">
-          Práctica Final · Electiva 2 DevOps · Contenedor: ${os.hostname()}
+          Práctica Final · De la Asignatura: Electiva 2 · DevOps
+          Un saludo al maestro Elvys Cruz, ha sido un placer tenerlo de docente · Bendiciones!!!
         </footer>
       </main>
     </body>
